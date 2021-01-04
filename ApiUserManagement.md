@@ -79,7 +79,7 @@ Date: Mon, 04 Jan 2021 02:00:14 GMT
 ]
 ```
 
-## Update User
+## Update API user
 
 Request
 
@@ -109,3 +109,32 @@ Date: Mon, 04 Jan 2021 03:47:04 GMT
   "data": null
 }
 ```
+
+## Delete API user
+
+Request
+
+```
+GET http://{{nbi_url}}/nbi/opr/delete?filter[username]=opr
+authorization: Bearer {{nbi_token}}
+```
+
+
+Response
+
+```
+HTTP/1.1 200 OK
+Content-Type: application/json; charset=UTF-8
+Vary: Accept-Encoding
+Date: Mon, 04 Jan 2021 03:53:46 GMT
+
+{
+  "code": 0,
+  "msgtype": "info",
+  "msg": "Success",
+  "data": null
+}
+```
+
+
+
