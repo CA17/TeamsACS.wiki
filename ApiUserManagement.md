@@ -23,3 +23,44 @@ Request
         "remark": "opr"
     }
 
+Response
+
+    HTTP/1.1 200 OK
+    Content-Type: application/json; charset=UTF-8
+    Vary: Accept-Encoding
+    Date: Mon, 04 Jan 2021 01:31:16 GMT
+    
+    {
+        "code": 0,
+        "msgtype": "info",
+        "msg": "Success",
+        "data": null
+    }
+
+
+## Query API users
+
+Request
+
+    GET http://{{nbi_url}}/nbi/opr/query?filter[username]=opr
+    authorization: Bearer {{nbi_token}}
+
+Response
+
+    HTTP/1.1 200 OK
+    Content-Type: application/json; charset=UTF-8
+    Vary: Accept-Encoding
+    Date: Mon, 04 Jan 2021 02:00:14 GMT
+    
+    [
+      {
+        "_id": "5f9ec620-bad9-51d7-a062-e6ac-00f0fa61",
+        "api_secret": "5ff26fe4-9b57-d15b-65f9-b5ea-1ed761d0",
+        "email": "test@teamsacs.com",
+        "level": "opr",
+        "remark": "opr",
+        "status": "enabled",
+        "username": "opr"
+      }
+    ]
+
