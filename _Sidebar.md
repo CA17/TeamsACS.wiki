@@ -1,7 +1,7 @@
 API Interface
 ==========================================================
 
-- [Api User Management](ApiUserManagement)
+- [API User Management](ApiUserManagement)
 - [API Token Get](ApiToken)
 - [Radius Online API](api_radius_online)
 - [Radius Accounting API](api_radius_accounting)
