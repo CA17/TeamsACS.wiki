@@ -3,7 +3,7 @@ Basic Data model
 
 - [VPE Model](VpeModel)
 - [CPE Model](CpeModel)
-
+- [Subscribe Model](SubscribeModel)
 
 
 API Interface
