@@ -1,8 +1,7 @@
 
 ## VPE
 
-VPE (VPNPE) is a special type of PE that is connected to the CPE not by traditional leased line technologies such as DDN/E1/POS/ETH/PVC,  
-but by tunneling technologies such as IPSec/L2TP/GRE/UDPVPN.
+VPE (VPNPE) is a special type of PE that is connected to the CPE not by traditional leased line technologies such as DDN/E1/POS/ETH/PVC,  but by tunneling technologies such as IPSec/L2TP/GRE/UDPVPN.
 
 The following is the data structure of vpe in the teamsacs system，  Some attributes are collected from genieacs, and some attributes are submitted through the form
 
