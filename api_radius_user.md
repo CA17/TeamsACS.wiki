@@ -1,5 +1,9 @@
 # Radius user management
 
+## Data Model
+
+[Subscribe Model](SubscribeModel)
+
 ## Create a new user
 
 Request
