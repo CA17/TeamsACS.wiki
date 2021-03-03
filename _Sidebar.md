@@ -1,8 +1,8 @@
 Basic Data model
 ==========================================================
 
-- [VPE](VpeModel)
-- [CPE](CpeModel)
+- [VPE Model](VpeModel)
+- [CPE Model](CpeModel)
 
 
 
