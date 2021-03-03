@@ -1,0 +1,26 @@
+# Radius user management
+
+## Create a new user
+
+Request
+
+```
+POST http://{{nbi_url}}/nbi/data/subscribe/add
+Content-Type: application/json
+authorization: Bearer {{nbi_token}}
+
+{
+  "username": "account01",
+  "email": "myacsaccount@gmail.com",
+  "product_id": "5fa6be59-7c82-c7a0-b5b9-46a3-24b46757",
+  "password": "123456",
+  "active_num": 3,
+  "addr_pool": "J8009",
+  "up_rate": 20000,
+  "down_rate": 20000,
+  "ip_addr": "",
+  "expire_time": "2022-12-31 00:00:00",
+  "status": "enabled",
+  "remark": "demo user"
+}
+```
