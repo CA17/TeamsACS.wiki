@@ -28,6 +28,22 @@ authorization: Bearer {{nbi_token}}
 }
 ```
 
+Response
+
+```
+HTTP/1.1 200 OK
+Content-Type: application/json; charset=UTF-8
+Date: Wed, 03 Mar 2021 15:00:11 GMT
+Content-Length: 73
+
+{
+  "code": 0,
+  "msgtype": "info",
+  "msg": "Success",
+  "data": null
+}
+```
+
 ## Update user
 
 Request
@@ -50,5 +66,21 @@ authorization: Bearer {{nbi_token}}
     "expire_time": "2022-12-31 00:00:00",
     "status": "enabled",
     "remark": "demo user"
+}
+```
+
+Response
+
+```
+HTTP/1.1 200 OK
+Content-Type: application/json; charset=UTF-8
+Date: Wed, 03 Mar 2021 15:00:11 GMT
+Content-Length: 73
+
+{
+  "code": 0,
+  "msgtype": "info",
+  "msg": "Success",
+  "data": null
 }
 ```
