@@ -12,7 +12,6 @@ authorization: Bearer {{nbi_token}}
 {
   "username": "account01",
   "email": "myacsaccount@gmail.com",
-  "product_id": "5fa6be59-7c82-c7a0-b5b9-46a3-24b46757",
   "password": "123456",
   "active_num": 3,
   "addr_pool": "J8009",
