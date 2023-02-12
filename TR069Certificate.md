@@ -27,3 +27,7 @@ cp server.crt /var/teamsacs/private/cwmp.tls.crt
 
 
 ```
+
+> It should be noted that the certificate prefix cwmp.tls is fixed, teamsacs program will default to /var/teamsacs/private/ directory, if there is no certificate file, it will create a default certificate file, default certificate file, CN=*.teamsac.cc, May not work in your environment
+
+
