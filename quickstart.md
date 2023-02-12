@@ -33,7 +33,7 @@ teamsacs -install
 
 Before proceeding, make sure that you have created the database and that the database server is running
 
-Modifying configuration file [/etc/teamsacs.yml](Configuration.md)
+Modifying configuration file [/etc/teamsacs.yml](Configuration)
 
 
 Start the service with the following commands
