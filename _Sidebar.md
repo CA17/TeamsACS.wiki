@@ -8,4 +8,4 @@ User Guide
 ==========================================================
 
 - [quickstart](quickstart)
-- [Configurations](Configuration)
+- [Configurations](Configuration.md)
