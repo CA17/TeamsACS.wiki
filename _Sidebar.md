@@ -2,10 +2,10 @@ Introduces
 ================================================
 
 - [Project Profile](home)
-- [open source license](license)
+- [Open source license](license)
 
 User Guide
 ==========================================================
 
-- [quickstart](quickstart)
+- [Quickstart](quickstart)
 - [Configurations](Configuration)
