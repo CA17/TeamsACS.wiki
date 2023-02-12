@@ -27,6 +27,12 @@ The TR069 protocol enables Mikrotik devices to be backed up regularly and then d
 and supports backup restoration via TR069.
 
 
+### Northbound Interface
+
+- Provide a unified API for various third-party management systems, based on the HTTPS Json protocol.
+- Provide basic equipment information and status data query API, and data maintenance API.
+- Provide various policy management APIs, such as firewall rules, routing tables, etc.
+
 # Install and config
 
 TeamsACS uses PostgreSQL as its primary database and uses the Timescaledb extension
@@ -72,8 +78,11 @@ services:
       - /data/teamsacs:/var/teamsacs
     environment:
       - GODEBUG=x509ignoreCN=0
+      - TEAMSACS_DB_HOST=pgdb
+      - TEAMSACS_DB_PORT=5432
+      - TEAMSACS_DB_USER=teamsacs
+      - TEAMSACS_DB_PWD=teamsacs
       - TEAMSACS_WEB_DEBUG=1
-      - TEAMSACS_SECRET=9b6de5cc-xxxx-xxxx-xxx-0f568ac9da37
     networks:
       teamsacs_network:
 
@@ -81,3 +90,16 @@ networks:
   teamsacs_network:
 
 ```
+
+## Links
+
+- [TeamsACS Documentation Wiki](https://github.com/ca17/teamsacs/wiki)
+- [Mikrotik Tr069 best practices](https://wiki.mikrotik.com/wiki/Tr069-best-practices)
+- [Mikrotik Tr069 client](https://wiki.mikrotik.com/wiki/Manual:TR069-client)
+- [Mikrotik TR069 client supported parameter reference](https://wiki.mikrotik.com/tr069ref/current.html)
+
+
+# Contribute
+
+We welcome contributions of any kind, including but not limited to issues, pull requests, documentation, examples, etc.
+
