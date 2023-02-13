@@ -9,6 +9,8 @@ Welcome to TeamsACS project!
 
 # TeamsACS
 
+<img width="1236" alt="image" src="https://user-images.githubusercontent.com/377938/218494949-def6c4e8-8425-495d-bcdf-533917cd71ef.png">
+
 TeamsACS is committed to providing superior ease of network management for work teams. We use Mikrotik's networking products as the base core.
 
 The core of the system is based on Golang technology, providing superior performance and an easy deployment experience.
