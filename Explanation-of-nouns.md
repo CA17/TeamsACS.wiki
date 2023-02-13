@@ -29,6 +29,10 @@ The following is a description quoting the official [Mikrotik Wiki](https://wiki
 
 > Full ROS configuration overwrite can be performed using Download RPC FileType="3 Vendor Configuration File" with any URL file name (except with ".alter" extension).
 
+### TR069 config session
+
+The TR069 config can be triggered manually at any time in the TeamsACS system. A full execution log is recorded for each release so that the user can view the status of the release at any time. This increases the transparency and traceability of the system and allows managers to monitor and manage the issuance of TR069 configs more effectively.
+
 
 ## Firmware config
 
@@ -69,4 +73,15 @@ The following is a description quoting the official [Mikrotik Wiki](https://wiki
 `RouterOS default configuration change (X MIKROTIK Factory Configuration File)`
 
 > This vendor specific FileType allows the change of the RouterOS default configuration script that is executed when /system reset-configuration command is executed (or the other means when router configuration is beeing reset).
+
+## TR069 preset
+
+In TeamsACS, a Tr069 preset is a pre-configured TR069 RPC operation described in a yaml format file, which includes the RPC method to be executed, parameters, error handling methods, etc. Tr069 presets can be executed manually or triggered by TR069 specific events such as a boot event, or by a backend timed task in TeamsACS.
+
+### TR069 preset task
+
+When the TR069 preset execution is triggered, the TeamsACS system creates a task to track the execution of the TR069 preset. During execution, the system records the content and status of the execution, making it easy for managers to monitor and evaluate the execution process. This helps managers to have a better understanding of the status of the configuration being issued and to be able to address any issues in a timely manner.
+
+
+
 
