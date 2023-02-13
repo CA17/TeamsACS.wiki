@@ -11,4 +11,4 @@ User Guide
 - [Quickstart](quickstart)
 - [Configurations](Configuration)
 - [TR069 certificate](TR069Certificate)
-- [Adding a new device](addNewDevice)
+- [Adding new device](Adding-new-device)
