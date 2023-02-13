@@ -3,6 +3,7 @@ Introduces
 
 - [Project Profile](home)
 - [Open source license](license)
+- [Explanation of nouns](ExplanationOfNouns)
 
 User Guide
 ==========================================================
