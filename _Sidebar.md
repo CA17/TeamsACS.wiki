@@ -14,6 +14,7 @@ User Guide
 - [Adding new device](Adding-new-device)
 - [Preset template](Preset-template)
 - [Configuring templates](Configuring-templates)
+- [Docker Deployment](Docker-Deployment)
 
 Web Console
 ==========================================================
