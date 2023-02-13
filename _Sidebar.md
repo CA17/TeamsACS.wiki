@@ -20,6 +20,8 @@ Web Console
 
 - [Dashboard](Dashboard)
 - [CPE Device](CPE-Device)
+  - [CPE Detail](CPE-Detail)
+  - [CPE Management](CPE-Management)
 - [TR069 config](TR069-config)
 - [TR069 Preset](TR069-Preset)
 - [Factoryreset Config](Factoryreset-Config)
