@@ -1,4 +1,4 @@
-## Fast add new cpe device
+## Quickly add CPE device
 
 <img width="1238" alt="image" src="https://user-images.githubusercontent.com/377938/218483850-c8d9e35f-3a80-48bf-8a8f-0f78b49480c4.png">
 
