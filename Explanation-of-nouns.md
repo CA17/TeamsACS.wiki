@@ -15,7 +15,7 @@ In TeamsACS, TR069 Config is mainly Configuration data of Configuration Change (
 
 Mikrotik devices are more flexible in dealing with Configuration Change (3 Vendor Configuration File) configuration data. The configuration it receives is the RouterOS script, through which more operations can be performed, such as configuring the router, setting up the firewall, etc. Mikrotik devices are a good choice to use because of their flexibility.
 
-The following is a description quoting the official Mikrotik Wiki
+The following is a description quoting the official [Mikrotik Wiki](https://wiki.mikrotik.com/wiki/Manual:TR069-client#CWMP_Session)
 
 `Configuration Change (3 Vendor Configuration File)`
 
