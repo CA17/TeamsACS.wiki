@@ -1,4 +1,3 @@
-# Explanation of nouns
 
 ## Node
 
