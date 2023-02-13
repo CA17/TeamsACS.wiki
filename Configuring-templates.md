@@ -26,6 +26,6 @@ In TeamsACS, templates are rendered using golang's text/template.  The variables
 ## Sample configuration
 
 - [Factoryreset Config](Factoryreset-config) 
-- [Lora UserManager6.49.7 for smips](Lora-UserManager6.49.7-for-smips)
+- [Firmware Config](Lora-UserManager6.49.7-for-smips)
 
 
