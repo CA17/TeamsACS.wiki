@@ -14,3 +14,22 @@ User Guide
 - [Adding new device](Adding-new-device)
 - [Preset template](Preset-template)
 - [Configuring templates](Configuring-templates)
+
+Web Console
+==========================================================
+
+- [Dashboard](Dashboard)
+- [CPE Device](CPE-Device)
+- [TR069 config](TR069-config)
+- [TR069 Preset](TR069-Preset)
+- [Factoryreset Config](Factoryreset-Config)
+- [Firmware Config](Firmware-Config)
+- [TR069 Session](TR069-Session)
+- [TR069 Tasks](TR069-Tasks)
+- [Settings](Settings)
+- [File Manager](File-Manager)
+
+
+
+
+
