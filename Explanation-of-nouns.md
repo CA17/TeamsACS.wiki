@@ -60,6 +60,13 @@ The following is a description quoting the official [Mikrotik Wiki](https://wiki
 > CPE will download XML, parse/validate its contents, download files from provided URLs and try to upgrade. The result will be reported with TransferComplete RPC.
 
 
+## Factoryreset config
 
 
+The following is a description quoting the official [Mikrotik Wiki](https://wiki.mikrotik.com/wiki/Manual:TR069-client#CWMP_Session)
+
+
+`RouterOS default configuration change (X MIKROTIK Factory Configuration File)`
+
+> This vendor specific FileType allows the change of the RouterOS default configuration script that is executed when /system reset-configuration command is executed (or the other means when router configuration is beeing reset).
 
