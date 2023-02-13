@@ -9,6 +9,7 @@ The order of execution is  FactoryresetConfig -> FirmwareConfig -> Downloads ->U
 
 In a set of preset tasks, only some operations can be set, if the preset is executed by the system scheduled task,factoryreset, firmwareconfig will be ignored
 
+If the preset is performed by a scheduled system task (the time policy is set to `sys_scheduled`), then factoryreset, firmwareconfig are ignored in the set of preset tasks.
 
 ```
 
