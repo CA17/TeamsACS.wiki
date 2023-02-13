@@ -9,7 +9,7 @@ User Guide
 ==========================================================
 
 - [Quickstart](quickstart)
-- [Configurations](Configuration)
+- [System Configurations](Configuration)
 - [TR069 certificate](TR069Certificate)
 - [Adding new device](Adding-new-device)
 - [Preset template](Preset-template)
